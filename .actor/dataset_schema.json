@@ -1,0 +1,68 @@
+{
+  "actorSpecification": 1,
+  "fields": {},
+  "views": {
+    "overview": {
+      "title": "Scientific Papers, Citation Velocity, Open-Access PDFs & AI RAG Chunks",
+      "transformation": {
+        "fields": [
+          "impactScore",
+          "sourceDb",
+          "publishedDate",
+          "title",
+          "authors",
+          "citationCount",
+          "doi",
+          "pdfUrl",
+          "markdownRagChunk",
+          "paperUrl"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "impactScore": {
+            "label": "Impact Score (0-100)",
+            "format": "number"
+          },
+          "sourceDb": {
+            "label": "Database",
+            "format": "text"
+          },
+          "publishedDate": {
+            "label": "Published",
+            "format": "text"
+          },
+          "title": {
+            "label": "Paper Title",
+            "format": "text"
+          },
+          "authors": {
+            "label": "Authors",
+            "format": "array"
+          },
+          "citationCount": {
+            "label": "Citations",
+            "format": "number"
+          },
+          "doi": {
+            "label": "DOI",
+            "format": "text"
+          },
+          "pdfUrl": {
+            "label": "Open-Access PDF",
+            "format": "link"
+          },
+          "markdownRagChunk": {
+            "label": "AI RAG Markdown Chunk",
+            "format": "text"
+          },
+          "paperUrl": {
+            "label": "Paper URL",
+            "format": "link"
+          }
+        }
+      }
+    }
+  }
+}

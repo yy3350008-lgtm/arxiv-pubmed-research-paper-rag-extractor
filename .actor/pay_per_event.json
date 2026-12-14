@@ -1,0 +1,12 @@
+{
+  "paper-extracted-and-scored": {
+    "eventTitle": "Scientific / Biomedical Paper Extracted & Citation-Scored",
+    "eventDescription": "Charged per scientific paper resolved across arXiv, PubMed/Europe PMC, or OpenAlex with full abstract, authors, affiliations, DOI, open-access PDF URL, BibTeX, and impact score ($3.00 per 1,000 papers).",
+    "eventPriceUsd": 0.003
+  },
+  "scientific-rag-chunk-emitted": {
+    "eventTitle": "Vector-Ready Literature RAG & MCP Chunk Emitted",
+    "eventDescription": "Charged per SHA-256 vector-indexed scientific literature Markdown chunk with MCP paper:// URI ($1.00 per 1,000 chunks).",
+    "eventPriceUsd": 0.001
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "actorSpecification": 1,
+  "name": "arxiv-pubmed-research-paper-rag-extractor",
+  "title": "arXiv, PubMed & OpenAlex Scientific Paper, Citation & AI RAG Miner",
+  "description": "Zero-browser scientific & biomedical literature intelligence miner across arXiv, PubMed / Europe PMC, and OpenAlex. Extracts peer-reviewed abstracts, authors, DOIs, PDF links, citation counts, BibTeX, and MCP/RAG Markdown chunks for AI research agents, biotech, and R&D teams.",
+  "version": "0.0",
+  "buildTag": "latest",
+  "categories": [
+    "AI",
+    "DEVELOPER_TOOLS",
+    "OPEN_SOURCE",
+    "OTHER"
+  ],
+  "minMemoryMbytes": 128,
+  "defaultMemoryMbytes": 256,
+  "maxMemoryMbytes": 1024,
+  "dockerfile": "../Dockerfile",
+  "readme": "../README.md",
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  }
+}

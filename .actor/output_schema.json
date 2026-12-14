@@ -1,0 +1,26 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "arXiv, PubMed & OpenAlex Scientific Paper & AI RAG Miner Output",
+  "properties": {
+    "items": {
+      "type": "string",
+      "title": "Deduplicated Scientific Papers, Citations, BibTeX & MCP RAG Chunks Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    },
+    "literatureReview": {
+      "type": "string",
+      "title": "Synthesized Literature Review & Citation Digest (LITERATURE_REVIEW.md)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/LITERATURE_REVIEW.md"
+    },
+    "bibtexBundle": {
+      "type": "string",
+      "title": "Ready-to-Cite BibTeX Bibliography (REFERENCES.bib)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/REFERENCES.bib"
+    },
+    "billingTelemetry": {
+      "type": "string",
+      "title": "Pay-Per-Event Billing Telemetry (BILLING_TELEMETRY.json)",
+      "template": "{{links.apiDefaultKeyValueStoreUrl}}/keys/BILLING_TELEMETRY.json"
+    }
+  }
+}
