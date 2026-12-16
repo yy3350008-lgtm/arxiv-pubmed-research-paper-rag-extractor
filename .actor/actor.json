@@ -1,8 +1,8 @@
 {
   "actorSpecification": 1,
   "name": "arxiv-pubmed-research-paper-rag-extractor",
-  "title": "arXiv, PubMed & OpenAlex Scientific Paper, Citation & AI RAG Miner",
-  "description": "Zero-browser scientific & biomedical literature intelligence miner across arXiv, PubMed / Europe PMC, and OpenAlex. Extracts peer-reviewed abstracts, authors, DOIs, PDF links, citation counts, BibTeX, and MCP/RAG Markdown chunks for AI research agents, biotech, and R&D teams.",
+  "title": "arXiv, PubMed & OpenAlex Scientific Paper & AI RAG Scraper",
+  "description": "Extract peer-reviewed papers, abstracts, citation counts, open-access PDFs, BibTeX & AI RAG Markdown chunks concurrently from arXiv, PubMed / Europe PMC & OpenAlex ($2/1K).",
   "version": "0.0",
   "buildTag": "latest",
   "categories": [
