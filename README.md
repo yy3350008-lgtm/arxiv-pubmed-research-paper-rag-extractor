@@ -2,6 +2,8 @@
 
 Query **arXiv, PubMed / Europe PMC, and OpenAlex** concurrently in one unified schema — returning **DOI-deduplicated peer-reviewed & preprint papers, citation counts, open-access PDF links, `@article` BibTeX entries, and vector-ready Markdown RAG / MCP chunks** at **$2.00 per 1,000 papers** (**zero headless browser**).
 
+> **Free Tier & Zero-Key Local CLI**: Apify's **$5.00/mo free Starter credit** extracts **1,660+ peer-reviewed papers/month** across arXiv, PubMed/Europe PMC, and OpenAlex (the 1-Click test costs **~$0.015**). Query single topics locally via `uvx sec-edgar-arxiv-rag-mcp`, or run concurrent multi-database literature reviews here.
+
 > **Zero-Config 1-Click Test**: Click **Start** with the default AI & biomedical search queries to mine arXiv, PubMed, and OpenAlex simultaneously, rank papers by citation impact (`0–100`), and export BibTeX + RAG chunks in under 6 seconds.
 
 ## Real Output Sample (Dataset Row + Preview Table)
@@ -108,4 +110,9 @@ for paper in client.dataset(run["defaultDatasetId"]).iterate_items():
     }
   }
 }
+```
+
+### 1-Command Claude Code CLI Setup
+```bash
+claude mcp add --transport sse apify-arxiv-pubmed-research-paper-rag-extractor "https://mcp.apify.com/sse?actors=ponderable_zeitgeist/arxiv-pubmed-research-paper-rag-extractor" --header "Authorization: Bearer YOUR_APIFY_API_TOKEN"
 ```

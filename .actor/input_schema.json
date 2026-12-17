@@ -39,7 +39,8 @@
       "description": "Maximum papers fetched per query from each enabled database.",
       "default": 5,
       "minimum": 1,
-      "maximum": 50
+      "maximum": 50,
+      "prefill": 10
     },
     "minPublicationYear": {
       "title": "Minimum Publication Year",
@@ -47,7 +48,8 @@
       "description": "Keep papers published in or after this year.",
       "default": 2023,
       "minimum": 1990,
-      "maximum": 2030
+      "maximum": 2030,
+      "prefill": 2024
     }
   },
   "required": [
