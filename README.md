@@ -1,6 +1,6 @@
-# arXiv, PubMed & OpenAlex Scientific Paper & AI RAG Scraper
+# arXiv, PubMed & OpenAlex Research Paper Scraper
 
-Query **arXiv, PubMed / Europe PMC, and OpenAlex** concurrently in one unified schema — returning **DOI-deduplicated peer-reviewed & preprint papers, citation counts, open-access PDF links, `@article` BibTeX entries, and vector-ready Markdown RAG / MCP chunks** at **$2.00 per 1,000 papers** (**zero headless browser**).
+Query **arXiv, PubMed / Europe PMC, and OpenAlex** concurrently in one unified schema — returning **DOI-deduplicated peer-reviewed & preprint papers, citation counts, open-access PDF links, `@article` BibTeX entries, and vector-ready Markdown RAG / MCP chunks** at **$3.00 per 1,000 papers** (`+$1.00/1K` Markdown RAG chunks) (**zero headless browser**).
 
 > **Free Tier & Zero-Key Local CLI**: Apify's **$5.00/mo free Starter credit** extracts **1,660+ peer-reviewed papers/month** across arXiv, PubMed/Europe PMC, and OpenAlex (the 1-Click test costs **~$0.015**). Query single topics locally via `uvx sec-edgar-arxiv-rag-mcp`, or run concurrent multi-database literature reviews here.
 
@@ -45,29 +45,6 @@ Query **arXiv, PubMed / Europe PMC, and OpenAlex** concurrently in one unified s
 - **Biotech, Pharma & Quant R&D Monitoring**: Schedule weekly digests on new clinical trials, pathology/imaging methods, or quantitative finance preprints.
 - **Enterprise Scientific RAG Pipelines**: Build domain-specific vector databases over peer-reviewed abstracts and open-access links in minutes.
 
-## Sample Output
-```json
-{
-  "query": "retrieval augmented generation benchmark",
-  "source": "openalex",
-  "paperId": "W4392817410",
-  "doi": "10.48550/arXiv.2402.19473",
-  "title": "CRAG: Comprehensive RAG Benchmark for Factual Question Answering",
-  "publishedYear": 2024,
-  "venue": "Advances in Neural Information Processing Systems (NeurIPS)",
-  "citationCount": 184,
-  "impactScore": 91.4,
-  "authors": ["Xiao Yang", "Kai Sun", "Hao Xin"],
-  "openAccessPdfUrl": "https://arxiv.org/pdf/2402.19473.pdf",
-  "bibtex": "@article{yang2024crag,\n  title={CRAG: Comprehensive RAG Benchmark...},\n  author={Yang, Xiao and Sun, Kai},\n  year={2024}\n}",
-  "ragChunk": {
-    "mcpUri": "paper://openalex/W4392817410",
-    "sha256VectorId": "7b20e91a5d4f8c31a60e12d9c4b87f03",
-    "markdown": "## CRAG: Comprehensive RAG Benchmark (2024 | Citations: 184)\n**Authors**: Xiao Yang, Kai Sun, Hao Xin\n**Abstract**: Retrieval-Augmented Generation has emerged..."
-  }
-}
-```
-
 ## Transparent Pay-Per-Event (PPE) Pricing
 
 | Event | Unit Price | Per 1,000 Units | When Charged |
@@ -95,7 +72,7 @@ run = client.actor("ponderable_zeitgeist/arxiv-pubmed-research-paper-rag-extract
 })
 
 for paper in client.dataset(run["defaultDatasetId"]).iterate_items():
-    print(paper["publishedYear"], paper["citationCount"], paper["title"])
+    print(paper["publicationYear"], paper["citationCount"], paper["title"])
 ```
 
 ### 2. Connect directly to Claude Desktop, Cursor, or Windsurf via Apify MCP
